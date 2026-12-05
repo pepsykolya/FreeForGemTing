@@ -1,5 +1,9 @@
 # FFGT — FreeForGem Ting
 
+> **FFGT is now part of FreeForGem.** Ting / Daler (DLR) mining is built into the main miner [FreeForGem](https://github.com/pepsykolya/FreeForGem) (`--algo ting`), with all its features: FFGD management, auto-tuning, split, HiveOS integration and updates. This standalone miner gets no new releases (0.2.2 is the last); please switch to [FreeForGem releases](https://github.com/pepsykolya/FreeForGem/releases).
+>
+> **FFGT теперь часть FreeForGem.** Майнинг Ting / Daler (DLR) встроен в основной майнер [FreeForGem](https://github.com/pepsykolya/FreeForGem) (`--algo ting`) со всеми его функциями: управление из FFGD, автоподбор, split, интеграция с HiveOS и обновления. Отдельный майнер больше не выпускается (0.2.2 — последняя версия); переходите на [релизы FreeForGem](https://github.com/pepsykolya/FreeForGem/releases).
+
 GPU miner for **Daler (DLR)** on the **Ting** blockchain (SHA-256 over Ting's tagged block header, 16-byte nonce).
 NVIDIA (CUDA, GTX 10 / sm_61 and newer, incl. CMP) and AMD (OpenCL). Linux, HiveOS, Windows. Developer fee **1 %**.
 
